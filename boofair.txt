@@ -1,0 +1,6 @@
+Date,Book,User,Pages
+2024-01-01,Python,Alice,30
+2024-01-01,Java,Bob,25
+2024-01-02,Python,Alice,20
+2024-01-02,DevOps,Charlie,40
+2024-01-03,Python,Bob,15
